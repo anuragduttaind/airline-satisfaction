@@ -5,6 +5,7 @@ Predicts whether an airline passenger is satisfied or not from flight and servic
 <p align="center">
   <img src="images/satisfaction-by-class.png" alt="Satisfaction by travel class" width="600">
 </p>
+
 ## Overview
 The data is the public [Airline Passenger Satisfaction](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction) dataset from Kaggle. The training file has 103,904 passengers and 25 columns: passenger details (gender, age, customer type), trip details (travel type, class, distance, delays) and 14 service ratings on a 0 to 5 scale. The target is `satisfaction` ("satisfied" or "neutral or dissatisfied"). The project cleans the data, adds delay features, selects the 12 most informative features and compares ten classifiers.
 
@@ -38,6 +39,7 @@ The EDA notebook uses a 9,009-row sample of the training file that is included i
 <p align="center">
   <img src="images/correlation-heatmap.png" alt="Correlation between numeric features" width="600">
 </p>
+
 ## Project structure
 ```
 airline-satisfaction/
@@ -50,7 +52,6 @@ airline-satisfaction/
 ├── notebooks/
 │   ├── airline-satisfaction-eda.ipynb     # exploratory analysis on the sample
 │   └── airline-satisfaction-model.ipynb   # cleaning, features and models on the full data
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
